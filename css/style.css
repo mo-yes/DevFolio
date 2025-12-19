@@ -1,0 +1,1021 @@
+/* =====================================================
+    GLOBAL STYLES
+   ===================================================== */
+
+/* Root Variables (Color System) */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --color-white: #ffffff;
+    --custom-whit-color: #f8f9fa;
+    --color-black: #000000;
+
+    --color-overlay: rgba(0, 0, 0, 0.5);
+    --color-navbar-bg: rgba(0, 0, 0, 0.856);
+
+    --color-primary: #0078ff;
+    --color-secondary: #00d4ff;
+
+    --color-text-light: #ffffff;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+}
+
+/* Reset default browser spacing */
+body {
+    scroll-behavior: smooth;
+    text-rendering: optimizeSpeed;
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    line-height: 1.7;
+}
+
+/* Headings & Brand Font */
+h1, h2, h3, h4, h5, h6,
+.navbar-brand {
+    font-family: 'Poppins', sans-serif;
+}
+/* Scroll Margin */
+section {
+    scroll-margin-top: 90px; 
+}
+
+/* Section Title Underline */
+.section-title {
+    font-size: 3rem;
+    font-weight: bold;
+    position: relative;
+    display: inline-block;
+}
+
+/* Underline Animation */
+.section-title::after {
+    content: "";
+    position: absolute;
+    width: 3.5rem;
+    height: 0.25rem;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    bottom: -0.75rem;
+    border-radius: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+/* =====================================================
+    HERO SECTION
+   ===================================================== */
+.hero {
+    min-height: 100vh;
+
+  /* Background image + overlay */
+    background-image:
+    linear-gradient(var(--color-overlay), var(--color-overlay)),
+    url(../images/hero-bg.jpg);
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+
+  /* Center content vertically */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+  /* Space for fixed navbar */
+    padding-top: 80px;
+}
+
+/* Hero Content */
+.content {
+    text-align: center;
+}
+
+/* Main Title */
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    color: var(--color-text-light);
+}
+
+/* =====================================================
+    NAVBAR
+   ===================================================== */
+
+.my-nav {
+    background-color: var(--color-navbar-bg) !important;
+}
+
+/* Remove default underline behavior */
+.nav-underline .nav-link {
+    position: relative;
+    overflow: hidden;
+    border-bottom: none;
+    color: var(--color-text-light);
+    transition: color 0.3s ease;
+}
+
+/* Custom underline animation */
+.nav-underline .nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0%;
+    height: 3px;
+    border-radius: 6px;
+    background-color: var(--color-white);
+    transition: width 0.4s ease;
+}
+
+/* Hover & Active state */
+.nav-underline .nav-link:hover::after,
+.nav-underline .nav-link.active::after {
+    width: 100%;
+}
+
+/* =====================================================
+    NAV ACTIVE STATE STYLES
+   ===================================================== */
+/* Default nav link state */
+.nav-link {
+    font-weight: 400;
+    opacity: 0.8;
+}
+
+/* Home active by default (when page first loads) */
+body:not(:has(:target)) .nav-link[href="#hero"] {
+    font-weight: 600;
+    opacity: 1;
+}
+
+/* Active link based on targeted section */
+body:has(#hero:target) .nav-link[href="#hero"],
+body:has(#about:target) .nav-link[href="#about"],
+body:has(#services:target) .nav-link[href="#services"],
+body:has(#portfolio:target) .nav-link[href="#portfolio"],
+body:has(#blog:target) .nav-link[href="#blog"],
+body:has(#contact:target) .nav-link[href="#contact"] {
+    font-weight: 500;
+    opacity: 1;
+}
+
+/* Active link underline */
+body:has(#hero:target) .nav-link[href="#hero"]::after,
+body:has(#about:target) .nav-link[href="#about"]::after,
+body:has(#services:target) .nav-link[href="#services"]::after,
+body:has(#portfolio:target) .nav-link[href="#portfolio"]::after,
+body:has(#blog:target) .nav-link[href="#blog"]::after,
+body:has(#contact:target) .nav-link[href="#contact"]::after {
+    width: 100%;
+}
+
+/* =====================================================
+    TYPING ANIMATION
+   ===================================================== */
+
+.head::after {
+    content: "";
+    animation: typing 15s steps(10) infinite;
+    white-space: nowrap;
+    border-right: 0.125rem solid var(--color-black);
+    color: var(--color-white);
+    font-size: 2.8125rem;
+    text-transform: capitalize;
+}
+/* ==========================
+    End Hero Section
+    ==========================
+ */
+
+
+
+
+/* =========================  
+    Start About Section
+ ======================== */
+.about{
+    background-color: var(--color-text-light);
+}
+
+/*  custom shadow */
+.custom-shadow{
+    box-shadow:0  0.125rem  0.375rem rgba(0, 0, 0, 0.3) ;
+    background-color: var(--color-text-light);
+}
+
+/* my heading */
+.my-heading{
+    font-size: 2rem;
+    display: inline-block;
+    position: relative;
+    margin: 0;
+}
+
+/* my heading after */
+.my-heading::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.625rem;
+    width: 70%;
+    height: 0.1875rem;
+    background-color:  var(--color-primary);
+}
+
+/* title s */
+.title-s {
+    font-weight: 600;
+    color: #1e1e1e;
+    font-size: 1.1rem;
+}
+
+/* title x */
+.title-x{
+    font-style: 2rem;
+}
+
+/* skill skill-item */
+.skill-mf .skill-item {
+    margin-bottom: 1.5rem;
+}
+
+/* skill skill-title */
+.skill-mf .skill-title {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    color: #1e1e1e;
+    margin-bottom: 0.5rem;
+}
+
+/* skill progress */
+.skill-mf .progress {
+    height: 0.5rem;
+    border-radius: 7px;
+    background-color: var(--color-white);
+}
+
+/* skill progress-bar background */
+.skill-mf .progress-bar {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+}
+
+/* Width Utilities for Skills */
+.w-50 { width: 50%; }
+.w-75 { width: 75%; }
+.w-85 { width: 85%; }
+.w-90 { width: 90%; }
+/* ======================== 
+    End About Section
+    ===================== */
+
+
+
+
+/* =========================
+    Start Services Section
+    =========================
+ */
+.services {
+    background-color: var(--custom-whit-color);
+}
+
+/* Services h3 */
+.services h3{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+/* Service Card */
+.service-card {
+    transition: all 0.4s ease;
+}
+
+/* Service Card Hover */
+.service-card:hover {
+    transform: translateY(-10px);
+}
+
+/* Icon circle */
+.service-icon {
+    width: 7.5rem;
+    height: 7.5rem;
+    border-radius: 50%;
+    background-color: var(--color-text-light);
+    box-shadow: 0 0 0 0.625rem var(--color-primary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 2rem auto 0.5rem;
+    transition: all 0.4s ease;
+}
+
+.service-icon i {
+    font-size: 3rem;
+    color: var(--color-black);
+    transition: color 0.4s ease;
+}
+
+/* Hover effects */
+.service-card:hover .service-icon {
+    background-color: var(--color-primary);
+    box-shadow: 0 0 0 0.625rem rgba(0, 120, 255, 0.3);
+}
+
+/* Hover effects Card Icon */
+.service-card:hover .service-icon i {
+    color: var(--color-text-light);
+}
+
+/* Text */
+.service-content p {
+    font-size: 1rem;
+}
+/* =========================== 
+    End Services Section
+    ========================== */
+
+
+
+
+
+/* =======================
+    START Experience SECTION
+  ====================== */
+/* Background */
+.experience {
+    background-image:
+    linear-gradient(rgba(0, 120, 255, 0.85), rgba(0, 120, 255, 0.85)),
+    url("../images/post-3.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: var(--color-text-light);
+}
+
+/* Item wrapper */
+.experience-item {
+    padding: 2rem 0;
+}
+
+/* Icon circle */
+.experience-icon {
+    width: 5.6rem;
+    height: 5.6rem;
+    border-radius: 50%;
+    border: 0.6rem solid var(--color-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 1rem;
+}
+
+/* Icon */
+.experience-icon i {
+    font-size: 1.8rem;
+}
+
+/* Text */
+.experience-content h4 {
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* Text p */
+.experience-content p {
+    font-size: 1rem;
+    text-transform: uppercase;
+    margin: 0;
+}
+/* =====================
+    END Experience SECTION
+    ===================*/
+
+
+
+
+
+    /* ====================
+    START Portfolio SECTION
+    ====================== */
+/* Work Box */
+.work-box {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border-radius: 0.75rem;
+    background: var(--color-text-light);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    height: 100%;
+}
+
+/* Work Box Hover */
+.work-box:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0, 120, 255, 0.15);
+}
+
+/* Work Image */
+.work-img {
+    position: relative;
+    overflow: hidden;
+    border-radius: 0.5rem 0.5rem 0 0;
+}
+
+/* Image Overlay */
+.work-img::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, transparent 60%, rgba(0, 0, 0, 0.4));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* Image Overlay Hover */
+.work-box:hover .work-img::after {
+    opacity: 1;
+}
+
+/* Image */
+.work-img img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.6s ease;
+}
+
+/* Image Hover */
+.work-box:hover .work-img img {
+    transform: scale(1.08);
+}
+
+/* Overlay Text */
+.overlay {
+    position: absolute;
+    bottom: 1rem;
+    left: 1rem;
+    color: var(--color-text-light);
+    font-weight: 500;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    padding: 0.4rem 1rem;
+    border-radius: 2rem;
+    font-size: 0.9rem;
+    z-index: 2;
+}
+
+/* Work Content Footer */
+.work-content {
+    padding: 1.25rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--color-text-light);
+    border-radius: 0 0 0.75rem 0.75rem;
+}
+
+/* Work Content h5 */
+.work-content h5 {
+    font-weight: 600;
+    margin: 0 0 0.25rem 0;
+    color: #333;
+    font-size: 1.1rem;
+}
+
+/* Work Content p */
+.w-more {
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* Work icon */
+.w-category {
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+/* Work Like icon transition */
+.w-like i {
+    transition: transform 0.3s ease;
+}
+
+/* Lightbox  for Portfolio images */
+.lightbox {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.92);
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    padding: 1rem;
+}
+
+/* Lightbox Target */
+.lightbox:target {
+    display: flex;
+    opacity: 1;
+}
+
+/* Lightbox Content */
+.lightbox-content {
+    position: relative;
+    max-width: 90%;
+    max-height: 90%;
+    animation: lightboxFade 0.4s ease-out;
+}
+
+/* Lightbox Image */
+.lightbox img {
+    max-width: 100%;
+    max-height: 80vh;
+    border-radius: 0.75rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+    display: block;
+    background:var(--color-black);
+}
+
+/* Lightbox Icon */
+.w-like i{
+    cursor: pointer;
+    color: var(--color-black);
+    transition: all 0.3s ease ;
+}
+
+/* Work Like icon hover */
+.w-like i:hover{
+    color: var(--color-primary);
+    transform: scale(1.2);
+}
+
+/* Lightbox Close */
+.lightbox-close {
+    position: fixed;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: 3rem;
+    height: 3rem;
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    z-index: 10000;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+/* Lightbox Close Hover */
+.lightbox-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: rotate(90deg);
+}
+
+/* Lightbox Close icon */
+.lightbox-close::before,
+.lightbox-close::after {
+    content: '';
+    position: absolute;
+    width: 20px;
+    height: 2px;
+    background: var(--color-white);
+    border-radius: 1px;
+}
+
+/* Lightbox Close icon */
+.lightbox-close::before {
+    transform: rotate(45deg);
+}
+
+/* Lightbox Close icon */
+.lightbox-close::after {
+    transform: rotate(-45deg);
+}
+
+/* lightbox target  */
+.lightbox:target ~ * {
+    overflow: hidden;
+}
+
+/* Lightbox Container */
+.lightbox-container {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+}
+
+/* ===========================
+    End Portfolio Section
+============================ */
+
+
+
+
+
+/* =======================
+Start testimonial Section
+======================== */
+.slider {
+    min-height: 32rem;
+    background-image: linear-gradient(to bottom, rgba(0, 119, 255, 0.8), rgba(0, 119, 255, 0.8)), url('../images/overlay-bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+/* Testimonial Image */
+.testimonial-img {
+    width: 8rem;
+    height: 8rem;
+    object-fit: cover;
+    border: 5px solid rgba(255, 255, 255, 0.5);
+    transition: border-color 0.3s ease;
+}
+
+/* Testimonial Image Hover */
+.testimonial-img:hover {
+    border-color: var(--color-white);
+}
+
+/* Testimonial Name */
+.testimonial-name {
+    font-weight: 700;
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Testimonial Text */
+.testimonial-text {
+    max-width: 28rem;
+    margin: 0 auto;
+    font-size: 1rem;
+    color: var(--color-white);
+    line-height: 1.6;
+}
+
+/* Carousel Indicators */
+.custom-indicators {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    gap: 0.5rem;
+}
+
+/* Carousel Indicator Item */
+.custom-indicators [data-bs-target] {
+    width: 0.85rem;
+    height: 0.85rem;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.5);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+/* Carousel Indicator Item Active */
+.custom-indicators .active {
+    background-color: var(--color-white);
+    transform: scale(1.2);
+}
+
+/* Optional: Add smooth fade transition for carousel */
+.carousel-fade .carousel-item {
+    transition: opacity 0.6s ease-in-out;
+}
+
+/* Optional: Add smooth fade transition for carousel */
+.carousel-fade .carousel-item.active {
+    opacity: 1;
+}
+
+/* ===========================
+    End testimonial Section
+============================*/
+
+
+
+
+
+
+
+
+
+
+/* ==========================
+    Start Blog Section
+========================== */
+
+/* Blog Section */
+#blog {
+    background: var(--color-text-light);
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+}
+
+/* Blog Cards Container */
+#blog .row {
+    margin-top: 2rem;
+}
+
+/* Blog Card */
+#blog .card {
+    border: none;
+    border-radius: 1rem;
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    height: 100%;
+    background: var(--color-white);
+}
+
+/* Blog Card Badge  */
+#blog .card .badge{
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+}
+
+/* Blog Card Hover */
+#blog .card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 120, 255, 0.15);
+}
+
+/* Card Image */
+#blog .card-img-top {
+    height: 220px;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+    width: 100%;
+}
+
+/* Card Image Hover */
+#blog .card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* Travel Badge */
+.travel {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    color: var(--color-white);
+    padding: 0.4rem 1.2rem;
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    z-index: 2;
+    box-shadow: 0 3px 10px rgba(0, 120, 255, 0.3);
+}
+
+/* Card Body */
+#blog .card-body {
+    padding: 1.5rem 1.5rem 0.5rem;
+    text-align: left;
+}
+
+/* Card Title */
+#blog .card-title {
+    font-weight: 600;
+    font-size: 1.2rem;
+    margin-bottom: 0.8rem;
+    line-height: 1.4;
+}
+
+/* Hover Link */
+.hover-link {
+    color: #222;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: block;
+}
+
+/* Hover Link Hover */
+.hover-link:hover {
+    color: var(--color-primary);
+    transform: translateX(5px);
+}
+
+/* Card Text */
+#blog .card-body p {
+    color: #666;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    display: -webkit-box;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Card Footer */
+#blog .card-footer {
+    padding: 1rem 1.5rem;
+    background: var(--color-white);
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    border-radius: 0 0 1rem 1rem;
+}
+
+/* Author Info */
+#blog .card-footer .d-flex:first-child {
+    align-items: center;
+}
+
+/* blog Card Footer circle image */
+#blog .card-footer img.rounded-circle {
+    width: 32px;
+    height: 32px;
+    object-fit: cover;
+    border: 2px solid var(--color-white);
+    transition: transform 0.3s ease;
+}
+
+/* blog Card Footer circle image hover */
+#blog .card:hover .card-footer img.rounded-circle {
+    transform: scale(1.1);
+}
+
+/* blog Card Footer name */
+#blog .card-footer .mx-2 {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #444;
+}
+
+/* Time Info */
+#blog .card-footer .d-flex:last-child {
+    color: #888;
+    font-size: 0.85rem;
+}
+
+/* Time Icon */
+#blog .card-footer .fa-clock {
+    color: var(--color-primary);
+    font-size: 0.9rem;
+}
+
+/* Card Before Effects */
+#blog .card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+/* blog Card Hover & Before  */
+#blog .card:hover::before {
+    opacity: 1;
+}
+
+/* Animation for cards */
+#blog .col-md-4 {
+    animation: fadeInUp 0.6s ease-out forwards;
+    opacity: 0;
+}
+
+/* Animation for cards child 1 */
+#blog .col-md-4:nth-child(1) {
+    animation-delay: 0.1s;
+}
+
+/* Animation for cards child 2 */
+#blog .col-md-4:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+/* Animation for cards child 3 */
+#blog .col-md-4:nth-child(3) {
+    animation-delay: 0.3s;
+}
+/* ==============================
+    End Blog Section
+=============================== */
+
+
+
+
+/* ===============================
+    Start Contact Section
+================================ */
+
+.contact {
+    background-image:
+    linear-gradient(var(--color-primary), var(--color-secondary)),
+    url(images/overlay-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+/* Section Box */
+.contact .bg-light {
+    border-radius: 5px;
+} 
+
+/* Contact Info */
+.contact-info li {
+    display: flex;
+    align-items: center;
+    font-size: 1.1rem;
+}
+
+/* Contact Info Icon */
+.contact-info i {
+    color: var(--color-primary);
+    margin-right: 15px;
+    font-size: 1.2rem;
+}
+
+/* Social Icons */
+.social-icon {
+    width: 45px;
+    height: 45px;
+    border: 2px solid var(--color-primary);
+    border-radius: 10px 0 10px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    transition:all 0.3s;
+    text-decoration: none;
+}
+
+/* Social Icons Hover */
+.social-icon:hover {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    color: var(--color-white);
+    transform: scale(1.1);
+}
+/* ==========================
+End Contact Section
+========================== */
+
+
+
+/* ===============================
+    Start Footer Section
+================================ */
+
+.footer {
+    background-color: var(--color-black);
+    color: var(--color-white);
+    font-size: 0.95rem;
+}
+/* Social Icons */
+.footer-social a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius:0 10px 0 10px;
+    border: 2px solid var(--color-primary);
+    color: var(--color-white);
+    background-color: transparent;
+    margin: 0 6px;
+    transition:all 0.3s ease-in-out;
+    text-decoration: none;
+}
+
+/* Social Icons Hover */
+.footer-social a:hover {
+    background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+    transform: scale(1.1);
+}
+/* ==========================
+End Footer Section
+========================== */
