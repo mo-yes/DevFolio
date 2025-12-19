@@ -1,19 +1,18 @@
 🚀 DevFolio Template
 
-DevFolio Template is a modern and fully responsive personal portfolio template designed to showcase your skills, projects, and experience in a clean and professional way.
-The template is built using HTML, CSS, and Bootstrap, with a strong focus on UI/UX and code organization.
+DevFolio Template is a modern, fully responsive personal portfolio website designed to showcase your skills, projects, and experience in a clean and professional way.
+Built using HTML, CSS, and Bootstrap, with a strong focus on UI/UX, responsiveness, and clean code structure.
 
-🌟 Live Demo
-
-(🔗 live website link here )
+🌐 Live Demo
+🔗 https://mo-yes.github.io/DevFolio/
 
 ✨ Features
 
-📱 Fully Responsive on all devices
+📱 Fully responsive on all devices
 
 🎨 Modern and clean user interface
 
-⚡ Smooth hover and transition effects
+⚡ Smooth hover effects and CSS transitions
 
 🖼️ Portfolio section with CSS-only Lightbox (No JavaScript)
 
@@ -21,11 +20,11 @@ The template is built using HTML, CSS, and Bootstrap, with a strong focus on UI/
 
 🧭 Bootstrap Grid System
 
-🌈 Gradient overlays and parallax background sections
+🌈 Gradient overlays & parallax background sections
 
 📬 Contact section layout
 
-🧠 Clean, readable, and beginner-friendly code
+🧠 Clean, readable, and junior-friendly code
 
 📂 Sections Included
 
@@ -61,19 +60,18 @@ Google Fonts
 
 📁 Project Structure
 DevFolio-Template/
-|
-├── Fonts/
-|      └── Poppins
+│
+├── fonts/
+│   └── Poppins/
 │
 ├── css/
-│   └── bootstrap.css
-│   └── all.min.css
-│   └── style.css
-|   └── responsev-animation.css
-|
+│   ├── bootstrap.css
+│   ├── all.min.css
+│   ├── style.css
+│   └── responsive-animations.css
 │
 ├── images/
-│   └── (project images)
+│   └── project images
 │
 ├── index.html
 └── README.md
@@ -82,30 +80,29 @@ DevFolio-Template/
 
 Clone the repository:
 
-git clone https://github.com/mo-yes/devfolio-template.git
+git clone https://github.com/mo-yes/DevFolio.git
 
 
-Open index.html in your browser
-
-Customize the content, colors, and images as needed
+Then simply open index.html in your browser.
 
 🎯 Customization
 
-🎨 Update colors from CSS variables or main styles
+🎨 Update colors from the main CSS styles
 
 🖼️ Replace images inside the /images folder
 
-✏️ Edit text content directly in index.html
+✏️ Edit content directly in index.html
+
+📱 Adjust responsive behavior inside responsive-animations.css
 
 👤 Author
 
 Mohamed Yasser
-
 💼 Front-End Developer
 
-🔗 GitHub: https://github.com/mo-yes
+GitHub: https://github.com/mo-yes
 
-💬 LinkedIn: (www.linkedin.com/in/mohamed-yasser-dev)
+LinkedIn: https://www.linkedin.com/in/mohamed-yasser-dev
 
 📄 License
 
